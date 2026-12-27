@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.coordinatorlayout.widget.CoordinatorLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#E6DAF8"
+    tools:context=".ui.dashboard.DashboardFragment">
+
+    <LinearLayout
+        android:id="@+id/container"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical"
+        android:gravity="center_horizontal"
+        android:padding="24dp"
+        app:layout_behavior="@string/appbar_scrolling_view_behavior">
+
+        <!-- Titre -->
+        <TextView
+            android:id="@+id/textDashboard"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Request Location"
+            android:textSize="28sp"
+            android:textStyle="bold"
+            android:textColor="#3A2A6A"
+            android:letterSpacing="0.02"
+            android:layout_marginTop="100dp"
+            android:layout_marginBottom="32dp" />
+
+        <!-- EditText stylé -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:padding="4dp"
+            android:background="@drawable/edittext_background"
+            android:elevation="4dp"
+            android:layout_marginBottom="24dp">
+
+            <EditText
+                android:id="@+id/edphone"
+                android:layout_width="match_parent"
+                android:layout_height="48dp"
+                android:hint="Phone number"
+                android:background="@android:color/transparent"
+                android:paddingHorizontal="14dp"
+                android:inputType="phone"
+                android:textColor="#000000"
+                android:textColorHint="#777777" />
+        </LinearLayout>
+
+        <!-- Bouton moderne -->
+        <Button
+            android:id="@+id/btnsendsms"
+            android:layout_width="match_parent"
+            android:layout_height="52dp"
+            android:text="Send SMS"
+            android:textAllCaps="false"
+            android:textStyle="bold"
+            android:textSize="16sp"
+            android:backgroundTint="#7A56D6"
+            android:textColor="#FFFFFF"
+
+            android:elevation="6dp" />
+
+    </LinearLayout>
+
+</androidx.coordinatorlayout.widget.CoordinatorLayout>

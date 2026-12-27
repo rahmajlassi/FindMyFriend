@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">FindMyFriend</string>
+    <string name="title_home">FindMyFriend</string>
+    <string name="title_dashboard">FindMyFriend</string>
+    <string name="title_notifications">FindMyFriend</string>
+    <string name="title_activity_maps">FindMyFriend</string>
+</resources>
